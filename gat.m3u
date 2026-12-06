@@ -5,26 +5,38 @@ https://raw.githubusercontent.com/mavin521/syiptv/main/123/1.m3u8
 https://fast.hidns.vip/163189/hoy78
 #EXTINF:-1 group-title="港澳台" tvg-name="RTHK TV 31 (1080p) [Geo-blocked]",RTHK TV 31 (1080p) [Geo-blocked]
 https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
-#EXTINF:-1 group-title="港澳台" tvg-name="TVB Plus",TVB Plus
-http://cc.123.rr.kg/163189/tvbp
 #EXTINF:-1 group-title="港澳台" tvg-name="TVBS-Asia (1080p)",TVBS-Asia (1080p)
 http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
 #EXTINF:-1 group-title="港澳台" tvg-name="Taiwan Indigenous TV (720p)",Taiwan Indigenous TV (720p)
 https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
 #EXTINF:-1 group-title="港澳台" tvg-name="Viutv",Viutv
 https://10.fast.hidns.vip/163189/viu/
+#EXTINF:-1 group-title="港澳台" tvg-name="三立台湾",三立台湾
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477050.m3u8
 #EXTINF:-1 group-title="港澳台" tvg-name="三立新闻",三立新闻
 https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV32.m3u8
+#EXTINF:-1 group-title="港澳台" tvg-name="东森戏剧",东森戏剧
+http://epg.pw/stream/8a8d24dd28e421e546583225a355f91570aef5e2ff82783eee6fcf5d9c4261ab.m3u8
+#EXTINF:-1 group-title="港澳台" tvg-name="东森洋片",东森洋片
+https://live.catvod.com/live.php?id=ettvwestern
 #EXTINF:-1 group-title="港澳台" tvg-name="东森超视",东森超视
 http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8
+#EXTINF:-1 group-title="港澳台" tvg-name="中天亚洲",中天亚洲
+http://epg.pw/stream/be8f735f8310f3f3435e8331072d38ec6957817f35a03ac533e86633699616f2.m3u8
 #EXTINF:-1 group-title="港澳台" tvg-name="中天新闻",中天新闻
-https://my5353.com/ztxw
+https://d2jc41c1shgcol.cloudfront.net/live/CtiNEWS1/playlist.m3u8
 #EXTINF:-1 group-title="港澳台" tvg-name="凤凰香港",凤凰香港
-https://epg.pw/stream/5f16dc7fc8aaaed3205516c63e4a8c24bca9dbba1181684244729cf574505b0e.m3u8
+http://cc.123.rr.kg/163189/fhhk
+#EXTINF:-1 group-title="港澳台" tvg-name="台视",台视
+http://epg.pw/stream/b6ef139af72b61f7963bb54d0bf7c1c33f13d61f4eb50c9346e2c8ce8812c3e9.m3u8
 #EXTINF:-1 group-title="港澳台" tvg-name="台视新闻",台视新闻
-http://epg.pw/stream/d3230731a96387dccb11e86bafb66b5715c55e8b3033cbf183d4972995cea362.m3u8
+http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
 #EXTINF:-1 group-title="港澳台" tvg-name="明珠台",明珠台
 http://cdn9.163189.xyz/smt1.1.php?id=pearl_twn
+#EXTINF:-1 group-title="港澳台" tvg-name="纬来综合",纬来综合
+https://epg.pw/stream/35977b6d6949604387ec2eef890876cda04cd06dcbc1d89c6d2fa0664da01c7f.m3u8
+#EXTINF:-1 group-title="港澳台" tvg-name="纬来育乐",纬来育乐
+https://live.catvod.com/live.php?id=videolandyule
 #EXTINF:-1 group-title="港澳台" tvg-name="翡翠台",翡翠台
 http://r.jdshipin.com/62WM7
 #EXTINF:-1 group-title="港澳台" tvg-name="靖天戏剧",靖天戏剧
