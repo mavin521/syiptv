@@ -16,6 +16,6 @@ http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8
 #EXTINF:-1 group-title="港澳台" tvg-name="凤凰香港",凤凰香港
 https://epg.pw/stream/5f16dc7fc8aaaed3205516c63e4a8c24bca9dbba1181684244729cf574505b0e.m3u8
 #EXTINF:-1 group-title="港澳台" tvg-name="明珠台",明珠台
-http://cdn9.163189.xyz/smt1.1.php?id=pearl_twn
+http://183.62.8.58:50085/tsfile/live/0018_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="港澳台" tvg-name="翡翠台",翡翠台
-http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv#http://112.92.129.96:9898/hls/91/index.m3u8
