@@ -1,33 +1,19 @@
 #EXTM3U
 #EXTINF:-1,Potplayer,Tivimate,OTT navigator可用，其它软件自行测试
 https://raw.githubusercontent.com/mavin521/syiptv/main/123/1.m3u8
-#EXTINF:-1 group-title="港澳台" tvg-name="HOY 78",HOY 78
-http://fast.hidns.vip/163189/hoy78
 #EXTINF:-1 group-title="港澳台" tvg-name="RTHK TV 31 (1080p) [Geo-blocked]",RTHK TV 31 (1080p) [Geo-blocked]
 https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
-#EXTINF:-1 group-title="港澳台" tvg-name="TVB Plus",TVB Plus
-http://167.88.62.43:64012/0.ts$IPV4•线路7
 #EXTINF:-1 group-title="港澳台" tvg-name="TVBS-Asia (1080p)",TVBS-Asia (1080p)
 http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
 #EXTINF:-1 group-title="港澳台" tvg-name="Taiwan Indigenous TV (720p)",Taiwan Indigenous TV (720p)
 https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
 #EXTINF:-1 group-title="港澳台" tvg-name="三立新闻",三立新闻
 https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV32.m3u8
-#EXTINF:-1 group-title="港澳台" tvg-name="东森洋片",东森洋片
-https://live.catvod.com/live.php?id=ettvwestern
 #EXTINF:-1 group-title="港澳台" tvg-name="东森超视",东森超视
 http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8
 #EXTINF:-1 group-title="港澳台" tvg-name="凤凰香港",凤凰香港
-http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=3&s=2
-#EXTINF:-1 group-title="港澳台" tvg-name="台视新闻",台视新闻
-http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
+https://epg.pw/stream/5f16dc7fc8aaaed3205516c63e4a8c24bca9dbba1181684244729cf574505b0e.m3u8
 #EXTINF:-1 group-title="港澳台" tvg-name="明珠台",明珠台
-http://183.62.8.58:50085/tsfile/live/0018_1.m3u8?key=txiptv&playlive=1&authid=0$IPV4•线路11
-#EXTINF:-1 group-title="港澳台" tvg-name="纬来育乐",纬来育乐
-http://62.210.89.250:24696/?id=93591d02f490f58c
-#EXTINF:-1 group-title="港澳台" tvg-name="翡翠台",翡翠台
-http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0$IPV4•线路14
-#EXTINF:-1 group-title="港澳台" tvg-name="靖天戏剧",靖天戏剧
-http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv058
-#EXTINF:-1 group-title="港澳台" tvg-name="靖天资讯",靖天资讯
-http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv065
+http://cdn9.163189.xyz/smt1.1.php?id=pearl_twn
+#EXTINF:-1 group-title="港澳台" tvg-name="靖天电影台 [线路2]",靖天电影台 [线路2]
+https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8
