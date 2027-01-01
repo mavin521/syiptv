@@ -1,12 +1,14 @@
 #EXTM3U
 #EXTINF:-1,Potplayer,Tivimate,OTT navigator可用，其它软件自行测试
 https://raw.githubusercontent.com/mavin521/syiptv/main/123/1.m3u8
+#EXTINF:-1 group-title="港澳台" tvg-name="HOY 78",HOY 78
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hoy78.flv#http://fast.hidns.vip/163189/hoy78
 #EXTINF:-1 group-title="港澳台" tvg-name="Pearl",Pearl
 http://27.41.251.17:1080/hls/568/index.m3u8
 #EXTINF:-1 group-title="港澳台" tvg-name="RTHK TV 31 (1080p) [Geo-blocked]",RTHK TV 31 (1080p) [Geo-blocked]
 https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
-#EXTINF:-1 group-title="港澳台" tvg-name="TVBS",TVBS
-https://hrtv.118138.xyz/hr/VFZCUw.m3u8
+#EXTINF:-1 group-title="港澳台" tvg-name="TVB Plus",TVB Plus
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/tvbp.flv
 #EXTINF:-1 group-title="港澳台" tvg-name="TVBS-Asia (1080p)",TVBS-Asia (1080p)
 http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
 #EXTINF:-1 group-title="港澳台" tvg-name="Taiwan Indigenous TV (720p)",Taiwan Indigenous TV (720p)
@@ -17,83 +19,15 @@ https://fastly.live.brightcove.com/6385235869112/ap-northeast-1/6282251407001/ey
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu.flv
 #EXTINF:-1 group-title="港澳台" tvg-name="三立新闻",三立新闻
 https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV32.m3u8
-#EXTINF:-1 group-title="港澳台" tvg-name="东森新闻",东森新闻
-https://hrtv.118138.xyz/hr/5Lic5qOu5paw6Ze7.m3u8
-#EXTINF:-1 group-title="港澳台" tvg-name="东森电影",东森电影
-https://hrtv.118138.xyz/hr/5Lic5qOu55S15b2x.m3u8
 #EXTINF:-1 group-title="港澳台" tvg-name="东森综合",东森综合
 http://50.7.38.210:8072/ettvzhonghe/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
-#EXTINF:-1 group-title="港澳台" tvg-name="东森美洲中国台",东森美洲中国台
-http://38.64.72.148/hls/modn/list/2003/chunklist0.m3u8
-#EXTINF:-1 group-title="港澳台" tvg-name="东森美洲卫视",东森美洲卫视
-http://38.64.72.148:80/hls/modn/list/2015/chunklist1.m3u8
 #EXTINF:-1 group-title="港澳台" tvg-name="东森超视",东森超视
-http://38.64.72.148/hls/modn/list/2013/chunklist0.m3u8
-#EXTINF:-1 group-title="港澳台" tvg-name="中天亚洲",中天亚洲
-http://tv.cloudcdn.me:80/live.ts?uid=4280&deviceMac=00:1A:79:17:C1:7F&channelId=133119
+http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8
 #EXTINF:-1 group-title="港澳台" tvg-name="中天新闻",中天新闻
-http://111.0.115.129:8081/live/222ztxw.m3u8
-#EXTINF:-1 group-title="港澳台" tvg-name="中视",中视
-http://220.135.64.124:5050/of-4gtv-4gtv040/index.m3u8?proxy=true
-#EXTINF:-1 group-title="港澳台" tvg-name="中视新闻",中视新闻
-https://hrtv.118138.xyz/hr/5Lit6KeG5paw6Ze7.m3u8
-#EXTINF:-1 group-title="港澳台" tvg-name="中视菁采台",中视菁采台
-http://167.88.62.43:64009/0.ts
-#EXTINF:-1 group-title="港澳台" tvg-name="八大第一台",八大第一台
-https://hrtv.118138.xyz/hr/5YWr5aSn56ys5LiA5Y-w.m3u8
+http://128.14.206.166/pull-f5-mptcp.flive.douyincdn.com/live/ztxw.flv
 #EXTINF:-1 group-title="港澳台" tvg-name="凤凰香港",凤凰香港
-http://115.29.242.38:9008/fengshows-hongkong.flv
-#EXTINF:-1 group-title="港澳台" tvg-name="华视",华视
-http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhsYahEFCCqlSKC7irf97yA8
-#EXTINF:-1 group-title="港澳台" tvg-name="华视新闻",华视新闻
-http://38.64.72.148/hls/modn/list/4025/playlist.m3u8
-#EXTINF:-1 group-title="港澳台" tvg-name="台视",台视
-https://hrtv.118138.xyz/hr/5Y-w6KeG.m3u8
-#EXTINF:-1 group-title="港澳台" tvg-name="台视新闻",台视新闻
-http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
-#EXTINF:-1 group-title="港澳台" tvg-name="台视综合",台视综合
-https://hrtv.118138.xyz/hr/5Y-w6KeG57u85ZCI.m3u8
-#EXTINF:-1 group-title="港澳台" tvg-name="壹电视",壹电视
-https://hrtv.118138.xyz/hr/5aO555S16KeG.m3u8
-#EXTINF:-1 group-title="港澳台" tvg-name="客家电视台",客家电视台
-http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhpwlubzdhpZAsA8onl3GBQY
-#EXTINF:-1 group-title="港澳台" tvg-name="寰宇新闻台湾",寰宇新闻台湾
-http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhggHtTpf4ukoE7M17XciCmM
-#EXTINF:-1 group-title="港澳台" tvg-name="明珠剧集台",明珠剧集台
-http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhit0s4_340YQYL2TDQ6OFDg
+http://bobohome.ignorelist.com:20247/fengshows?id=3.m3u8
 #EXTINF:-1 group-title="港澳台" tvg-name="明珠台",明珠台
-http://120.238.94.82:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="港澳台" tvg-name="民视",民视
-https://hrtv.118138.xyz/hr/5rCR6KeG.m3u8
-#EXTINF:-1 group-title="港澳台" tvg-name="民视新闻",民视新闻
-http://38.64.72.148:80/hls/modn/list/4012/playlist.m3u8
-#EXTINF:-1 group-title="港澳台" tvg-name="澳门莲花",澳门莲花
-https://37rgxrlbwv370sk6f1s.traesite.cn/lotus/live.m3u8
-#EXTINF:-1 group-title="港澳台" tvg-name="澳门莲花卫视",澳门莲花卫视
-http://103.38.82.178:5006/proxy/lotustv-live.m3u8
-#EXTINF:-1 group-title="港澳台" tvg-name="纬来电影",纬来电影
-https://hrtv.118138.xyz/hr/57qs5p2l55S15b2x.m3u8
-#EXTINF:-1 group-title="港澳台" tvg-name="纬来育乐",纬来育乐
-https://live.catvod.com/live.php?id=videolandyule
+http://120.234.44.98:18180/TV00000000000000000035@HHZT
 #EXTINF:-1 group-title="港澳台" tvg-name="翡翠台",翡翠台
-http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="港澳台" tvg-name="翡翠综合台",翡翠综合台
-http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhleGGjNbVv9LcZMuzoyj4HQ
-#EXTINF:-1 group-title="港澳台" tvg-name="靖天国际台",靖天国际台
-http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhrEy6xtPBbzHujR-z7tFotg
-#EXTINF:-1 group-title="港澳台" tvg-name="靖天戏剧",靖天戏剧
-http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhvGjTCG8OtutrFA34DR-F1A
-#EXTINF:-1 group-title="港澳台" tvg-name="靖天日本台",靖天日本台
-http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhv3OtjNBSjWs71KCDwa04KI
-#EXTINF:-1 group-title="港澳台" tvg-name="靖天欢乐台",靖天欢乐台
-http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhn7rTkQSJkqmxr_C8ODTSEQ
-#EXTINF:-1 group-title="港澳台" tvg-name="靖天电影",靖天电影
-https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8
-#EXTINF:-1 group-title="港澳台" tvg-name="靖天综合台",靖天综合台
-http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhmJJy7S9plKj9eM6p5sZvCk
-#EXTINF:-1 group-title="港澳台" tvg-name="靖天育乐台",靖天育乐台
-http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhq0XEq7qoP_pNPdYqyqbGXM
-#EXTINF:-1 group-title="港澳台" tvg-name="非凡新闻",非凡新闻
-http://167.88.62.43:64018/0.ts
-#EXTINF:-1 group-title="港澳台" tvg-name="香港卫视",香港卫视
-https://piccpndali.v.myalicdn.com/audio/xianggangweishi_2.m3u8
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv
